@@ -1,0 +1,28 @@
+# Build & CMake
+build/
+out/
+CMakeUserPresets.json
+
+# vcpkg
+vcpkg_installed/
+
+# MSVC / Visual Studio
+.vs/
+*.user
+*.suo
+*.pdb
+*.ilk
+*.obj
+*.idb
+*.exe
+*.dll
+*.lib
+*.exp
+
+# Node / Frontend
+node_modules/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
