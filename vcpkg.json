@@ -1,0 +1,10 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "cromiq",
+  "version-semver": "0.1.0",
+  "description": "Lightweight, open-source display color, vibrance, and per-game profile manager for Windows.",
+  "dependencies": [
+    "wil",
+    "nlohmann-json"
+  ]
+}

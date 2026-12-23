@@ -7,3 +7,7 @@
 Lightweight, open-source display color, vibrance, and per-game profile manager for Windows.
 
 > **Status:** Early development. See [LICENSE](LICENSE) for details.
+
+## Build Instructions
+
+_Coming soon._
