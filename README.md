@@ -1,5 +1,6 @@
-# cromiq
-
+<p align="center">
+  <img src="docs/assets/banner.png" alt="Cromiq" width="100%" />
+</p>
 <p align="center">
   <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License" />
   <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6.svg" alt="Windows 10/11" />
