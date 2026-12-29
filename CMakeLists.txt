@@ -13,7 +13,9 @@ find_package(nlohmann_json CONFIG REQUIRED)
 
 add_executable(cromiq
     src/main.cpp
+    src/resources.rc
 )
+
 
 target_link_libraries(cromiq
     PRIVATE

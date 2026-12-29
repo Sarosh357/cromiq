@@ -1,0 +1,6 @@
+#pragma code_page(65001)
+#include "resource.h"
+
+// Lowest ID (101) becomes the default .exe icon in Windows Explorer
+IDI_ICON1     ICON "../assets/cromiq.ico"
+IDI_TRAY_ICON ICON "../assets/tray_icon.ico"
